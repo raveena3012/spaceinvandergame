@@ -1,0 +1,11 @@
+entrypoint = "main.py"
+
+modules = ["python-3.10:v11-20230711-eb29cca"]
+
+audio = true
+
+hidden = [".pythonlibs"]
+
+[nix]
+channel = "stable-23_05"
+packages = ["SDL2", "SDL2_image", "SDL2_mixer", "SDL2_ttf", "fontconfig", "freetype", "libjpeg", "libpng", "pkg-config", "portmidi"]
